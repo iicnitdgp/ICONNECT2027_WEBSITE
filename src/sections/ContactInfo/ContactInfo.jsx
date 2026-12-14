@@ -41,6 +41,8 @@ export default function ContactInfo({
                     </a>
                   )}
 
+                  {c.email && c.phone && <br />}
+
                   {c.phone && (
                     <a href={`tel:${c.phone}`}>
                       {c.phone}

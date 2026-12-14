@@ -1,18 +1,22 @@
 export const contact = {
   coordinators: [
     {
+      name: "Prof. Aniruddha Mondal",
+      department: "Dept. of Physics",
+      email : "amondal.phy@nitdgp.ac.in",
+      phone: "+919434789024"
+    },
+    {
       name: "Dr. Sandeep Raj",
       department: "Dept. of ECE",
-      email: "sraj.ece@nitdgp.ac.in"
+      email: "sraj.ece@nitdgp.ac.in",
+      phone : "+919386199102"
     },
     {
       name: "Dr. Asmita Bose",
       department: "Dept. of EE",
-      email: "abose.ee@nitdgp.ac.in"
-    },
-    {
-      name: "Prof. Aniruddha Mondal",
-      phone: "9434789024"
+      email: "abose.ee@nitdgp.ac.in",
+      phone:'+917430033888'
     },
   ],
 

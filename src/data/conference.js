@@ -11,7 +11,7 @@ export const conference = {
   organizer: {
     name: "National Institute of Technology Durgapur",
     shortName: "NIT Durgapur",
-    department: "Department of Physics",
+    department: "Interdisciplinary Departments",
     address: "Durgapur-713209, West Bengal, India",
     website: null,
     description: "The Department of Physics at the National Institute of Technology Durgapur is organizing I-CoNNECT 2027, bringing together research across seven multidisciplinary tracks.",
