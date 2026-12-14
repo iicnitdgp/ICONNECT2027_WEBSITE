@@ -7,7 +7,7 @@ import "./AboutConference.css";
 export default function AboutConference() {
   const facts = [
     ["Dates", conference.displayDates],
-    ["Organised by", `${conference.organizer.department}, ${conference.organizer.shortName}`],
+    ["Jointly Organised by", `${conference.organizer.department}, ${conference.organizer.shortName}`],
     ["Technical co-sponsor", "IEEE West Bengal"],
     ["Venue", conference.venue ?? "To be confirmed"],
   ];
