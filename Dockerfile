@@ -14,6 +14,6 @@ RUN npm run build
 EXPOSE 3000
 
 # CMD executes while the starting of the container
-CMD ["npx" , "serve" , "-s" , "dist"]
+CMD ["npx", "serve", "-s", "dist", "-l", "3000", "-c", "/app/dist/serve.json"]
 
 #check log file sudo docker logs <container id>
