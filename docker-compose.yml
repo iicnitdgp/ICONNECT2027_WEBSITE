@@ -5,7 +5,7 @@ services:
   iconnect-client:
     build: .
     ports:
-      - "8080:3000"
+      - "127.0.0.1:8080:3000"
     # volumes:
     #   - upload_data:/app/uploades
     restart: unless-stopped
