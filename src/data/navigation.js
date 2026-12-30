@@ -16,6 +16,7 @@ export const navigation = [
       { label: "Proceedings", to: "/proceedings" },
     ],
   },
+  { label: "CMT Acknowledgment", to: "/cmt-acknowledgment" }, 
   { label: "Registration", to: "/registration" },
   { label: "Partners", to: "/sponsors" },
   { label: "Contact", to: "/contact" },

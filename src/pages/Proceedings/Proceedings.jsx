@@ -17,10 +17,10 @@ export default function Proceedings() {
             <h2>{proceedings.noShow.title}</h2>
             <p>{proceedings.noShow.text}</p>
           </article>
-          <article>
+          {/* <article>
             <h2>{proceedings.cmtAcknowledgment.title}</h2>
             <p>{proceedings.cmtAcknowledgment.text}</p>
-          </article>
+          </article> */}
         </div>
       </section>
     </>
