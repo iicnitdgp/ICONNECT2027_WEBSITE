@@ -11,6 +11,7 @@ import Proceedings from "./pages/Proceedings/Proceedings";
 import Sponsors from "./pages/Sponsors/Sponsors";
 import Contact from "./pages/Contact/Contact";
 import NotFound from "./pages/NotFound/NotFound";
+import CmtAcknowledgment from "./pages/CmtAcknowledgment/CmtAcknowledgment";
 import "./styles/global.css";
 
 export default function AppRoutes() {
@@ -27,6 +28,7 @@ export default function AppRoutes() {
         <Route path="proceedings" element={<Proceedings />} />
         <Route path="sponsors" element={<Sponsors />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="cmt-acknowledgment" element={<CmtAcknowledgment />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
