@@ -1,9 +1,9 @@
 export const announcements = [
   {
     id: "submission-opens",
-    date: "2026-12-01",
-    displayDate: "01 December 2026",
-    title: "Paper submission begins on 1 December 2026",
+    date: "2026-12-05",
+    displayDate: "05 December 2026",
+    title: "Paper submission begins on 5 December 2026",
     body: "Authors are invited to prepare original full-length research papers using the IEEE conference template. The Microsoft CMT submission link will be made available once confirmed.",
     to: "/author-guidelines",
   },

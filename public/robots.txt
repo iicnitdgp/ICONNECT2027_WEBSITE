@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iconnect2027.nitdgp.ac.in/sitemap.xml
