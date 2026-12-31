@@ -5,18 +5,18 @@ export const navigation = [
     children: [
       { label: "About", to: "/about" },
       { label: "Committees", to: "/committees" },
-      { label: "Important Dates", to: "/important-dates" },
+      { label: "Important Dates", to: "/importantdates" },
     ],
   },
   {
     label: "Authors",
     children: [
-      { label: "Call for Papers", to: "/call-for-papers" },
-      { label: "Author Guidelines", to: "/author-guidelines" },
+      { label: "Call for Papers", to: "/callforpapers" },
+      { label: "Author Guidelines", to: "/authorguidelines" },
       { label: "Proceedings", to: "/proceedings" },
     ],
   },
-  { label: "CMT Acknowledgment", to: "/cmt-acknowledgment" }, 
+  // { label: "CMT Acknowledgment", to: "/cmtacknowledgment" }, 
   { label: "Registration", to: "/registration" },
   { label: "Partners", to: "/sponsors" },
   { label: "Contact", to: "/contact" },

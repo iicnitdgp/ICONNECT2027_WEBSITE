@@ -21,14 +21,14 @@ export default function AppRoutes() {
         <Route index element={<Home />} />
         <Route path="about" element={<About />} />
         <Route path="committees" element={<Committees />} />
-        <Route path="call-for-papers" element={<CallForPapers />} />
-        <Route path="important-dates" element={<ImportantDates />} />
-        <Route path="author-guidelines" element={<AuthorGuidelines />} />
+        <Route path="callforpapers" element={<CallForPapers />} />
+        <Route path="importantdates" element={<ImportantDates />} />
+        <Route path="authorguidelines" element={<AuthorGuidelines />} />
         <Route path="registration" element={<Registration />} />
         <Route path="proceedings" element={<Proceedings />} />
         <Route path="sponsors" element={<Sponsors />} />
         <Route path="contact" element={<Contact />} />
-        <Route path="cmt-acknowledgment" element={<CmtAcknowledgment />} />
+        {/* <Route path="cmtacknowledgment" element={<CmtAcknowledgment />} /> */}
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

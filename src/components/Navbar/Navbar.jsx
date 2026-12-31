@@ -1,3 +1,4 @@
+
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { navigation } from "../../data/navigation";
@@ -49,7 +50,6 @@ export default function Navbar() {
       <div className="container nav__inner">
 
         <Link to="/" className="nav__brand">
-
           <img
             src={sponsors.organizer.logo}
             alt="NIT Durgapur logo"
@@ -59,7 +59,6 @@ export default function Navbar() {
           <span className="nav__brand-text">
             {conference.shortName}
           </span>
-
         </Link>
 
         <button
@@ -89,69 +88,101 @@ export default function Navbar() {
         >
           <ul className="nav__list">
 
-            {navigation.map((item) => {
-              if (!item.children) {
-                return (
-                  <li key={item.label}>
-                    <NavLink
-                      to={item.to}
-                      end
-                      className={linkClass}
-                    >
-                      {item.label}
-                    </NavLink>
-                  </li>
-                );
-              }
+            {/* Home */}
+            <li>
+              <NavLink to="/" end className={linkClass}>
+                Home
+              </NavLink>
+            </li>
 
-              const isOpen = openMenu === item.label;
+            {/* Conference */}
+            <li
+              className={`nav__item${openMenu === "Conference" ? " is-open" : ""}`}
+            >
+              <button
+                type="button"
+                className={`nav__link nav__link--button${
+                  ["/about", "/committees", "/importantdates"].includes(pathname)
+                    ? " is-active"
+                    : ""
+                }`}
+                aria-expanded={openMenu === "Conference"}
+                onClick={() =>
+                  setOpenMenu(
+                    openMenu === "Conference" ? null : "Conference"
+                  )
+                }
+              >
+                Conference
+                <span className="nav__caret" aria-hidden="true" />
+              </button>
 
-              const groupActive = item.children.some(
-                (child) => child.to === pathname
-              );
+              <ul className="nav__dropdown">
+                <li><NavLink to="/about" className="nav__sublink">About</NavLink></li>
+                <li><NavLink to="/committees" className="nav__sublink">Committees</NavLink></li>
+                <li><NavLink to="/importantdates" className="nav__sublink">Important Dates</NavLink></li>
+              </ul>
+            </li>
 
-              return (
-                <li
-                  key={item.label}
-                  className={`nav__item${isOpen ? " is-open" : ""}`}
-                >
+            {/* Authors */}
+            <li
+              className={`nav__item${openMenu === "Authors" ? " is-open" : ""}`}
+            >
+              <button
+                type="button"
+                className={`nav__link nav__link--button${
+                  ["/callforpapers", "/authorguidelines", "/proceedings"].includes(pathname)
+                    ? " is-active"
+                    : ""
+                }`}
+                aria-expanded={openMenu === "Authors"}
+                onClick={() =>
+                  setOpenMenu(
+                    openMenu === "Authors" ? null : "Authors"
+                  )
+                }
+              >
+                Authors
+                <span className="nav__caret" aria-hidden="true" />
+              </button>
 
-                  <button
-                    type="button"
-                    className={`nav__link nav__link--button${
-                      groupActive ? " is-active" : ""
-                    }`}
-                    aria-expanded={isOpen}
-                    onClick={() =>
-                      setOpenMenu(isOpen ? null : item.label)
-                    }
-                  >
-                    {item.label}
+              <ul className="nav__dropdown">
+                <li><NavLink to="/callforpapers" className="nav__sublink">Call for Papers</NavLink></li>
+                <li><NavLink to="/authorguidelines" className="nav__sublink">Author Guidelines</NavLink></li>
+                <li><NavLink to="/proceedings" className="nav__sublink">Proceedings</NavLink></li>
+              </ul>
+            </li>
 
-                    <span
-                      className="nav__caret"
-                      aria-hidden="true"
-                    />
-                  </button>
+            {/* CMT Acknowledgment - Static HTML */}
+            <li>
+              <a
+                href="/cmtacknowledgment/"
+                className="nav__link"
+              >
+                CMT Acknowledgment
+              </a>
+            </li>
 
-                  <ul className="nav__dropdown">
-                    {item.children.map((child) => (
-                      <li key={child.to}>
-                        <NavLink
-                          to={child.to}
-                          className={({ isActive }) =>
-                            `nav__sublink${isActive ? " is-active" : ""}`
-                          }
-                        >
-                          {child.label}
-                        </NavLink>
-                      </li>
-                    ))}
-                  </ul>
+            {/* Registration */}
+            <li>
+              <NavLink to="/registration" className={linkClass}>
+                Registration
+              </NavLink>
+            </li>
 
-                </li>
-              );
-            })}
+            {/* Partners */}
+            <li>
+              <NavLink to="/sponsors" className={linkClass}>
+                Partners
+              </NavLink>
+            </li>
+
+            {/* Contact */}
+            <li>
+              <NavLink to="/contact" className={linkClass}>
+                Contact
+              </NavLink>
+            </li>
 
           </ul>
         </nav>
