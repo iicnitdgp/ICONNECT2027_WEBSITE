@@ -28,7 +28,7 @@ export default function AppRoutes() {
         <Route path="proceedings" element={<Proceedings />} />
         <Route path="sponsors" element={<Sponsors />} />
         <Route path="contact" element={<Contact />} />
-        {/* <Route path="cmtacknowledgment" element={<CmtAcknowledgment />} /> */}
+        <Route path="cmtacknowledgment" element={<CmtAcknowledgment />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
