@@ -156,7 +156,7 @@ export default function Navbar() {
             {/* CMT Acknowledgment - Static HTML */}
             <li>
               <a
-                href="/cmtacknowledgment/"
+                href="/cmtacknowledgment/index.html"
                 className="nav__link"
               >
                 CMT Acknowledgment

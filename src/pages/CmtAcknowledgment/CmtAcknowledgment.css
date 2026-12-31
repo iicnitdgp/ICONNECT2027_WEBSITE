@@ -1,0 +1,19 @@
+
+.cmt-section {
+  min-height: 300px;
+}
+
+.cmt-content {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.cmt-content p {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  color: inherit;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+}
